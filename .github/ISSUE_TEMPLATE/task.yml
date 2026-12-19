@@ -1,0 +1,31 @@
+name: Task
+description: One buildable piece of a spec, or development work that is neither a bug nor a feature
+title: 'chore: '
+labels: [chore]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What to build
+      description: One short paragraph, the behaviour or change and why it is needed. Link the spec when one exists.
+    validations:
+      required: true
+
+  - type: textarea
+    id: blocked-by
+    attributes:
+      label: Blocked by
+      description: Issue numbers that must land first, or "nothing".
+      value: nothing
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: A check someone can run or observe, one line per criterion.
+      value: |
+        - [ ]
+    validations:
+      required: true
